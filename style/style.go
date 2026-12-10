@@ -15,7 +15,7 @@ func From(url string) dom.Element {
 
 // FromString attaches CSS source. Remove the returned node to unload it.
 func FromString(css string) dom.Element {
-	node := dom.Style().Text(css)
+	node := dom.StyleTag().Text(css)
 	dom.Head().Children(node)
 	return node
 }

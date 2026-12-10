@@ -105,7 +105,7 @@ func (e Element) Detach() Element {
 // Remove releases listeners on this node and its descendants, then detaches it.
 func (e Element) Remove() { e.Dispose(); e.Detach() }
 
-// Dispose releases managed listeners without removing the node.
+// Dispose releases managed listeners and styles without removing the node.
 func (e Element) Dispose() {
 	e.disposeTree(true)
 }

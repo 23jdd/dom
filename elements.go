@@ -52,7 +52,7 @@ func Iframe() Element   { return Create("iframe") }
 func Dialog() Element   { return Create("dialog") }
 func Details() Element  { return Create("details") }
 func Summary() Element  { return Create("summary") }
-func Style() Element    { return Create("style") }
+func StyleTag() Element { return Create("style") }
 func Link() Element     { return Create("link") }
 func Svg() Element      { return CreateNS("http://www.w3.org/2000/svg", "svg") }
 func Path() Element     { return CreateNS("http://www.w3.org/2000/svg", "path") }

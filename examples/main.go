@@ -54,5 +54,6 @@ func main() {
 		}},
 		dom.Route{Path: "/*path", View: func() dom.Element { return dom.P().Text("页面不存在") }},
 	)
+	dom.Body().Children(styleShowcase())
 	select {}
 }

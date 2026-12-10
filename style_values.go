@@ -66,13 +66,13 @@ func number(value float64) string {
 }
 
 // Color can only be built with validated constructors. Its zero value is transparent.
-type Color struct{ css string }
+type Color struct{ colorCSS string }
 
 func (c Color) String() string {
-	if c.css == "" {
+	if c.colorCSS == "" {
 		return "transparent"
 	}
-	return c.css
+	return c.colorCSS
 }
 
 // RGB accepts packed RRGGBB, e.g. RGB(0x2563eb).
